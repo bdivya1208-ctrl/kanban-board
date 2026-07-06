@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kanban Board</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>✨ Kanban Board</h1>
+        <p class="subtitle">Organize tasks. Boost productivity.</p>
+
+        <div class="task-input">
+            <input type="text" id="taskInput" placeholder="What needs to be done?">
+            <button id="addBtn">+ Add Task</button>
+        </div>
+
+        <div class="board">
+
+            <div class="column">
+                <h2>📋 To Do</h2>
+                <div id="todo" class="task-container"></div>
+            </div>
+
+            <div class="column">
+                <h2>⚡ In Progress</h2>
+                <div id="progress" class="task-container"></div>
+            </div>
+
+            <div class="column">
+                <h2>✅ Done</h2>
+                <div id="done" class="task-container"></div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

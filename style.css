@@ -1,0 +1,160 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    min-height:100vh;
+
+    background:
+    radial-gradient(circle at top left,#7f5af0,#16161a),
+    radial-gradient(circle at bottom right,#00d4ff,#16161a);
+
+    background-color:#0f172a;
+
+    color:white;
+    padding:40px;
+}
+
+.container{
+    max-width:1400px;
+    margin:auto;
+}
+
+h1{
+    text-align:center;
+    font-size:3rem;
+    margin-bottom:10px;
+
+    background:linear-gradient(90deg,#9f7aea,#00d4ff);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.subtitle{
+    text-align:center;
+    color:#cbd5e1;
+    margin-bottom:30px;
+}
+
+.task-input{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    margin-bottom:35px;
+}
+
+.task-input input{
+    width:450px;
+    padding:15px;
+
+    border:none;
+    border-radius:12px;
+
+    background:#1e293b;
+    color:white;
+
+    font-size:16px;
+}
+
+.task-input button{
+    background:linear-gradient(135deg,#7f5af0,#8b5cf6);
+
+    border:none;
+    color:white;
+
+    padding:15px 25px;
+    border-radius:12px;
+
+    cursor:pointer;
+    font-weight:600;
+    transition:.3s;
+}
+
+.task-input button:hover{
+    transform:translateY(-2px);
+}
+
+.board{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.column{
+    background:rgba(255,255,255,.05);
+
+    backdrop-filter:blur(15px);
+
+    border:1px solid rgba(255,255,255,.1);
+
+    border-radius:20px;
+
+    padding:20px;
+
+    min-height:500px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+
+.column h2{
+    margin-bottom:20px;
+}
+
+.task-container{
+    min-height:400px;
+}
+
+.task{
+    background:#1e293b;
+
+    border-radius:12px;
+
+    padding:15px;
+    margin-bottom:15px;
+
+    cursor:grab;
+
+    transition:.3s;
+}
+
+.task:hover{
+    transform:translateY(-3px);
+}
+
+.task-text{
+    font-size:15px;
+}
+
+.delete-btn{
+    margin-top:10px;
+
+    background:#ef4444;
+    color:white;
+
+    border:none;
+
+    padding:8px 12px;
+    border-radius:8px;
+
+    cursor:pointer;
+}
+
+@media(max-width:900px){
+
+    .board{
+        grid-template-columns:1fr;
+    }
+
+    .task-input{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .task-input input{
+        width:100%;
+    }
+
+}
